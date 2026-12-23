@@ -46,7 +46,7 @@
 
 |  ID  |  BRAND  |  MODEL  |  YEAR OF PROD.  |  KM  |  TYPE  |  TRANSMISSION  |  ENGINE  |  ENGINE-DISPL.  |
 |:-----|:--------:|:------:|:------:|:------:|:------:|:------:|:------:|------:|
-|  1 |  Fiat  |  Panda 4x4  |  1980  |  900000  |  offroad  |  manual  |  madonne  |  1100 fire  |
+|  1 |  Fiat  |  Panda 4x4  |  1980  |  900000  |  offroad  |  manual  |  petrol  |  1100 fire  |
 |  2  |  Ferrari  |  F40  |  1992  |  1992  |  1000  |  racecar  |  manual  |  petrol  |  2,936 cc (2.9 L) twin-turbocharged V8  |
 |  3  |  Nissan  |  GTR R-34  |  1999  |  1999  |  20000  |  jdm  |  manual  |  petrol  |  2.6 L twin-turbocharged RB26DETT I6  |
 
